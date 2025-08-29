@@ -1,0 +1,40 @@
+name: cortex
+base: core22
+version: '1.0.0'
+summary: System tray application with web rendering
+description: |
+  Cortex is a system tray application that provides secure web browsing
+  capabilities and profile management. It integrates with the desktop
+  environment through GTK and provides access to setup instructions
+  via an embedded web view.
+
+grade: stable
+confinement: strict
+
+apps:
+  cortex:
+    command: cortex
+    plugs:
+      - desktop
+      - desktop-legacy
+      - wayland
+      - x11
+      - home
+      - network
+      - network-bind
+      - browser-support
+
+parts:
+  cortex:
+    plugin: go
+    source: .
+    build-packages:
+      - libgtk-3-dev
+      - libx11-dev
+      - pkg-config
+    stage-packages:
+      - libgtk-3-0
+      - libx11-6
+      - libgdk-pixbuf2.0-0
+      - libpango-1.0-0
+      - libcairo2

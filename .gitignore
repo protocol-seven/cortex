@@ -1,0 +1,82 @@
+# Go build artifacts
+/cortex
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test binary and coverage files
+*.test
+*.out
+*.prof
+
+# Go vendor directory (if using)
+vendor/
+
+# Go module cache
+go.sum
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Linux specific
+*~
+.fuse_hidden*
+.nfs*
+
+# Packaging artifacts
+*.snap
+*.deb
+*.rpm
+*.pkg.tar.xz
+*.AppImage
+*.flatpak
+
+# Build directories
+build/
+dist/
+AppDir/
+
+# Debian packaging artifacts
+debian/.debhelper/
+debian/cortex/
+debian/files
+debian/*.substvars
+debian/*.log
+debian/tmp/
+
+# Snap packaging artifacts
+parts/
+prime/
+stage/
+snap/.snapcraft/
+*.snap
+
+# Flatpak artifacts
+.flatpak-builder/
+build-dir/
+repo/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Profile and storage data (if contains sensitive info)
+# Uncomment if needed:
+# profile/
+# storage/

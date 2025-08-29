@@ -1,0 +1,16 @@
+Source: cortex
+Section: misc
+Priority: optional
+Maintainer: Cortex Team <team@cortex.protocol7.net>
+Build-Depends: debhelper-compat (= 13), golang-go, libgtk-3-dev, libx11-dev, pkg-config
+Standards-Version: 4.6.0
+Homepage: https://cortex.protocol7.net
+
+Package: cortex
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libgtk-3-0, libx11-6, chromium-browser | google-chrome-stable
+Description: System tray application with web rendering
+ Cortex is a system tray application that provides secure web browsing
+ capabilities and profile management. It integrates with the desktop
+ environment through GTK and provides access to setup instructions
+ via an embedded web view.

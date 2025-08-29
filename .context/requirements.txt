@@ -1,0 +1,11 @@
+Using Go, GTK and X11, build and publish a snap called "cortex" that can be installed by running "snap install cortex".
+
+This app will be deployed on Ubuntu, Linux Mint, Fedora and Pop!_OS environments.
+
+The snap should inherit a secure web rendering engine (Chromium, which has to be installed on the system), and use it to browse to a URL: https://VERSION.launcher.cortex.protocol7.net - which just shows the setup instructions.
+
+The snap itself uses device storage (it has access to a folder to store profile information).
+
+The app should run by adding an icon to the system tray. When clicked, it should slide open a panel no wider than 800px (sized on a 27" 2560x1440 monitor) as the full interaction surface.
+
+The app should be packaged using Snap, Dev, AppImage and Flatpak.

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod init:*)",
+      "Bash(go mod:*)",
+      "Bash(make:*)",
+      "Bash(go build:*)",
+      "Bash(echo:*)",
+      "Bash(go:*)",
+      "Bash(pkg-config:*)",
+      "Bash(sudo apt:*)",
+      "Bash(sudo apt install:*)",
+      "Bash(dpkg:*)",
+      "Bash(rm:*)",
+      "Bash(./cortex)",
+      "Bash(CGO_ENABLED=1 go build -v -o cortex .)",
+      "Bash(chmod:*)",
+      "Bash(./install-deps.sh)"
+    ],
+    "deny": []
+  }
+}

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Cortex
+Comment=System tray application with web rendering
+Exec=cortex
+Icon=applications-system
+Type=Application
+Categories=Utility;Network;
+NoDisplay=true
+StartupNotify=false
