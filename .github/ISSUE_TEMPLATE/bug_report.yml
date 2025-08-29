@@ -1,0 +1,110 @@
+name: 🐛 Bug Report
+description: Report a bug or issue with Cortex
+title: "[Bug]: "
+labels: ["bug", "triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug! Please fill out the sections below to help us understand and fix the issue.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear and concise description of what the bug is.
+      placeholder: Describe the issue...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+      placeholder: Describe what you expected...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce this issue?
+      placeholder: |
+        1. Go to...
+        2. Click on...
+        3. See error...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: distribution
+    attributes:
+      label: Linux Distribution
+      description: Which Linux distribution are you using?
+      options:
+        - Ubuntu
+        - Linux Mint
+        - Fedora
+        - Pop!_OS
+        - Other (please specify in additional context)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: package-format
+    attributes:
+      label: Package Format
+      description: How did you install Cortex?
+      options:
+        - Snap
+        - Deb
+        - AppImage
+        - Flatpak
+        - Built from source
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Cortex Version
+      description: What version of Cortex are you running?
+      placeholder: "v1.0.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: system-info
+    attributes:
+      label: System Information
+      description: Additional system details (desktop environment, display resolution, etc.)
+      placeholder: |
+        Desktop Environment: GNOME/KDE/XFCE
+        Display Resolution: 2560x1440
+        GTK Version: 3.24.x
+        Chromium Version: xxx.x.xxxx.xx
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Any relevant log output (run `./cortex` from terminal to see logs)
+      render: shell
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add any other context, screenshots, or information about the problem here.
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: By submitting this issue, you agree to follow our Code of Conduct
+      options:
+        - label: I agree to follow this project's Code of Conduct
+          required: true

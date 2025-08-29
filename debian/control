@@ -1,7 +1,7 @@
 Source: cortex
 Section: misc
 Priority: optional
-Maintainer: Cortex Team <team@cortex.protocol7.net>
+Maintainer: Protocol Seven <cortex@protocol7.net>
 Build-Depends: debhelper-compat (= 13), golang-go, libgtk-3-dev, libx11-dev, pkg-config
 Standards-Version: 4.6.0
 Homepage: https://cortex.protocol7.net

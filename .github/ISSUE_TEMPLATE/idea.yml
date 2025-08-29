@@ -1,0 +1,115 @@
+name: 💡 Idea
+description: Share a general idea or concept for Cortex
+title: "[Idea]: "
+labels: ["idea", "discussion"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for Cortex? We'd love to hear it! This is the place for brainstorming, early-stage concepts, and general suggestions.
+
+  - type: textarea
+    id: idea-description
+    attributes:
+      label: Your Idea
+      description: Describe your idea in detail. What inspired it?
+      placeholder: I had this idea about...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: idea-type
+    attributes:
+      label: Idea Type
+      description: What kind of idea is this?
+      options:
+        - New Feature Concept
+        - UI/UX Improvement
+        - Architecture Enhancement
+        - Integration Opportunity
+        - Performance Optimization
+        - User Experience
+        - Community/Project Management
+        - Developer Experience
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: inspiration
+    attributes:
+      label: Inspiration
+      description: What inspired this idea? Any examples from other applications or experiences?
+      placeholder: I noticed that other applications like... or when I was using...
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Potential Benefits
+      description: How could this idea benefit Cortex users or the project?
+      placeholder: |
+        - Users would benefit by...
+        - The project could improve by...
+        - This could enable...
+
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Perceived Complexity
+      description: How complex do you think implementing this idea might be?
+      options:
+        - Simple - Could be done quickly
+        - Moderate - Might take some work
+        - Complex - Would be a significant undertaking
+        - Unknown - I'm not sure
+    validations:
+      required: false
+
+  - type: textarea
+    id: target-users
+    attributes:
+      label: Target Users
+      description: Who would benefit most from this idea?
+      placeholder: |
+        - Power users who...
+        - New users who...
+        - Developers who...
+        - Everyone because...
+
+  - type: textarea
+    id: similar-apps
+    attributes:
+      label: Similar Implementations
+      description: Have you seen similar ideas implemented elsewhere? How did they work?
+      placeholder: App X does something similar by...
+
+  - type: textarea
+    id: challenges
+    attributes:
+      label: Potential Challenges
+      description: What challenges or obstacles might this idea face?
+      placeholder: This might be challenging because...
+
+  - type: textarea
+    id: additional-thoughts
+    attributes:
+      label: Additional Thoughts
+      description: Any other thoughts, variations, or related ideas?
+
+  - type: checkboxes
+    id: discussion
+    attributes:
+      label: Discussion
+      options:
+        - label: I'm interested in discussing this idea further with the community
+        - label: I'd be willing to help with research or planning if this idea moves forward
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: By submitting this issue, you agree to follow our Code of Conduct
+      options:
+        - label: I agree to follow this project's Code of Conduct
+          required: true
